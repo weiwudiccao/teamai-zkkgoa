@@ -12,10 +12,10 @@ votes:
     last_recalled_at: 2026-12-01T08:15:56.984Z
     recalled_session_count: 6
   server-management:
-    recalled_count: 37
+    recalled_count: 39
     upvoted_count: 0
-    last_recalled_at: 2026-12-01T09:19:04.795Z
-    recalled_session_count: 18
+    last_recalled_at: 2026-12-01T09:58:46.502Z
+    recalled_session_count: 19
   服务器容量安全清理边界与复查口径-2026-08-31-txcivx:
     recalled_count: 2
     upvoted_count: 0
@@ -38,7 +38,6 @@ votes:
     recalled_session_count: 2
 deltas: {}
 deliveredSyncIds:
-  - 2df87fff-0bc8-4cdc-857f-52aa8cd49143
   - 4dbdda69-51a9-41ba-89d3-bd5484cccf7d
   - c3e46bc4-4d1c-4260-a4af-39a20a0551f3
   - 8fd3b1c0-024d-4761-acc6-fed6117de1a9
@@ -48,3 +47,4 @@ deliveredSyncIds:
   - f89c1ba8-73ca-4198-b0e2-317e2aed5747
   - 062845f9-cd25-4a29-9bcb-e8c59b10fe45
   - dcda6438-6a21-4d4a-9174-77effcd81a8c
+  - 41252dae-4554-42ea-9986-1f7ae3033a5a
