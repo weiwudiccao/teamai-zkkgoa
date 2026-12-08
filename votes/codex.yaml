@@ -13,15 +13,15 @@ votes:
     recalled_session_count: 6
   server-management:
     recalled_count: 52
-    upvoted_count: 1
+    upvoted_count: 2
     last_recalled_at: 2026-12-08T01:36:28.862Z
-    last_upvoted_at: 2026-12-02T07:37:31.827Z
+    last_upvoted_at: 2026-12-08T02:41:05.123Z
     recalled_session_count: 25
   服务器容量安全清理边界与复查口径-2026-08-31-txcivx:
-    recalled_count: 3
+    recalled_count: 4
     upvoted_count: 0
-    last_recalled_at: 2026-12-02T03:32:02.888Z
-    recalled_session_count: 3
+    last_recalled_at: 2026-12-08T02:40:22.595Z
+    recalled_session_count: 4
   00-zkkgoa-work-mode:
     recalled_count: 3
     upvoted_count: 0
@@ -39,7 +39,6 @@ votes:
     recalled_session_count: 4
 deltas: {}
 deliveredSyncIds:
-  - 184455d6-7757-49f3-b699-9048317421d8
   - cb42b2dd-b1e3-4dbe-95f9-d9c38d0b5fa8
   - 2ebea549-b23c-425b-be77-caee2bd0ac90
   - e8136613-df64-485e-b8cf-a53f9f89b498
@@ -49,3 +48,4 @@ deliveredSyncIds:
   - 1ea6e1b8-c020-480a-a350-e7a321103891
   - b63a3b34-02a7-46ae-b979-53bcd1d5c39d
   - e04eb40e-8390-4319-879a-116c0e7d53be
+  - f6b8dc30-d00e-4b7e-8a8b-f99cf212e34a
