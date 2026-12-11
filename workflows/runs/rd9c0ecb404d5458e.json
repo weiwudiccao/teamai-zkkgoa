@@ -3,14 +3,79 @@
   "run": "rd9c0ecb404d5458e",
   "workflow": "teamai-share-learnings",
   "sourceHash": "9d4cd10f7e7c374fcfcf102e79a59d9d86eb7bdfd208e417d2286ff5de614e5e",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "default",
     "teamaiVersion": "0.31.0"
   },
-  "status": "running",
+  "status": "succeeded",
   "startedAt": "2026-12-11T08:15:06.327Z",
   "username": "codex",
-  "publishedAt": "2026-12-11T08:15:06.405Z"
+  "publishedAt": "2026-12-11T08:16:49.288Z",
+  "driver": {
+    "kind": "skill"
+  },
+  "endedAt": "2026-12-11T08:16:49.282Z",
+  "retainedUntil": "2026-12-25T08:16:49.282Z",
+  "durationMs": 102955,
+  "steps": [
+    {
+      "step": "learning",
+      "pass": 1,
+      "tool": "codex",
+      "outcome": "success",
+      "runMode": "attended"
+    },
+    {
+      "step": "approve",
+      "answer": {
+        "choice": "yes",
+        "channel": "auto_approve",
+        "agent": false
+      },
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute[0]",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended",
+      "outcomes": [
+        {
+          "kind": "learning",
+          "id": "数字分身多轮问答提速与撤权验证-2026-12-11-40il8v"
+        }
+      ]
+    },
+    {
+      "step": "share-session",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "share-session.publish",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended"
+    },
+    {
+      "step": "share-session.score",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 7,
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 1,
+    "cancelled": 0
+  },
+  "iterations": 3
 }

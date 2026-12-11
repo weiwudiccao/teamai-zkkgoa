@@ -972,7 +972,7 @@ outcomes:
         output: 58397432
       interventions: 38
 workflows:
-  runs: 1
-  succeeded: 1
+  runs: 2
+  succeeded: 2
   failed: 0
-  totalDurationMs: 403907
+  totalDurationMs: 506862
