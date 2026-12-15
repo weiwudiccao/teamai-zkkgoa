@@ -1,22 +1,22 @@
 version: 2
 votes:
   erp与组织效率ontology的模块复用接入模板-2026-11-17-rz0lqu:
-    recalled_count: 46
+    recalled_count: 47
     upvoted_count: 4
-    last_recalled_at: 2026-12-14T11:28:56.187Z
+    last_recalled_at: 2026-12-15T07:44:15.031Z
     last_upvoted_at: 2026-11-26T03:13:30.060Z
-    recalled_session_count: 25
+    recalled_session_count: 26
   ontology语义证据接入的易复发陷阱-2026-11-17-78hzg6:
     recalled_count: 6
     upvoted_count: 0
     last_recalled_at: 2026-12-01T08:15:56.984Z
     recalled_session_count: 6
   server-management:
-    recalled_count: 60
+    recalled_count: 61
     upvoted_count: 2
-    last_recalled_at: 2026-12-15T07:38:01.993Z
+    last_recalled_at: 2026-12-15T07:44:15.031Z
     last_upvoted_at: 2026-12-08T02:41:05.123Z
-    recalled_session_count: 31
+    recalled_session_count: 32
   服务器容量安全清理边界与复查口径-2026-08-31-txcivx:
     recalled_count: 4
     upvoted_count: 0
@@ -44,7 +44,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 315bb473-20f2-4009-8cea-8286d242e335
   - abc7ef9b-eda1-4ada-a4ef-f237fd9ba581
   - 4fa0abdd-7767-4aaf-b0a1-426b099b8d41
   - 243c27ac-707b-4db0-be6f-014f5e3e90a7
@@ -54,3 +53,4 @@ deliveredSyncIds:
   - 9ddd3d8f-7972-4116-a5d5-aad97cec23b3
   - a3a506e5-2251-4363-9a6c-3e51c844507f
   - 63b58b8a-df85-4384-bc33-ab06d2e3ef4f
+  - ec19e3b7-01ca-4e9d-9692-50cca381c989
