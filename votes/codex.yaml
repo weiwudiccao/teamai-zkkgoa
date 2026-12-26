@@ -1,27 +1,27 @@
 version: 2
 votes:
   erp与组织效率ontology的模块复用接入模板-2026-11-17-rz0lqu:
-    recalled_count: 51
+    recalled_count: 53
     upvoted_count: 4
-    last_recalled_at: 2026-12-26T08:34:00.235Z
+    last_recalled_at: 2026-12-26T16:42:24.272Z
     last_upvoted_at: 2026-11-26T03:13:30.060Z
-    recalled_session_count: 29
+    recalled_session_count: 30
   ontology语义证据接入的易复发陷阱-2026-11-17-78hzg6:
-    recalled_count: 7
+    recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-12-25T13:35:54.927Z
-    recalled_session_count: 7
+    last_recalled_at: 2026-12-26T16:42:24.272Z
+    recalled_session_count: 8
   server-management:
-    recalled_count: 61
+    recalled_count: 62
     upvoted_count: 2
-    last_recalled_at: 2026-12-15T07:44:15.031Z
+    last_recalled_at: 2026-12-26T16:42:24.272Z
     last_upvoted_at: 2026-12-08T02:41:05.123Z
-    recalled_session_count: 32
+    recalled_session_count: 33
   服务器容量安全清理边界与复查口径-2026-08-31-txcivx:
-    recalled_count: 4
+    recalled_count: 5
     upvoted_count: 0
-    last_recalled_at: 2026-12-08T02:40:22.595Z
-    recalled_session_count: 4
+    last_recalled_at: 2026-12-26T16:42:24.272Z
+    recalled_session_count: 5
   00-zkkgoa-work-mode:
     recalled_count: 3
     upvoted_count: 0
@@ -33,10 +33,10 @@ votes:
     last_recalled_at: 2026-12-08T04:32:22.343Z
     recalled_session_count: 6
   20-server-management:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 0
-    last_recalled_at: 2026-12-15T07:38:01.993Z
-    recalled_session_count: 6
+    last_recalled_at: 2026-12-26T16:42:24.272Z
+    recalled_session_count: 7
   数字分身多轮问答提速与撤权验证-2026-12-11-40il8v:
     recalled_count: 2
     upvoted_count: 0
@@ -44,7 +44,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - b130b04f-9296-4c31-83ea-366db5cfe127
   - ca51109a-88b1-41d5-aab1-f995dff1dec3
   - 0ab6b940-51fb-4250-90a5-c5cdcbafc8f0
   - 9ddd3d8f-7972-4116-a5d5-aad97cec23b3
@@ -54,3 +53,4 @@ deliveredSyncIds:
   - b9c5c0c0-2b81-42ac-82d9-79b16863bd4f
   - 910576c3-ec3a-44f9-a951-12f3fdb5e0d1
   - 008df347-36c4-442d-9ebe-5bac912f0e6e
+  - 12cbb117-006e-42c5-8bfe-9b0816524195
