@@ -1,11 +1,11 @@
 version: 2
 votes:
   erp与组织效率ontology的模块复用接入模板-2026-11-17-rz0lqu:
-    recalled_count: 55
+    recalled_count: 57
     upvoted_count: 4
-    last_recalled_at: 2026-12-26T23:44:40.546Z
+    last_recalled_at: 2026-12-29T11:13:25.374Z
     last_upvoted_at: 2026-11-26T03:13:30.060Z
-    recalled_session_count: 30
+    recalled_session_count: 31
   ontology语义证据接入的易复发陷阱-2026-11-17-78hzg6:
     recalled_count: 8
     upvoted_count: 0
@@ -44,7 +44,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - a3a506e5-2251-4363-9a6c-3e51c844507f
   - 63b58b8a-df85-4384-bc33-ab06d2e3ef4f
   - ec19e3b7-01ca-4e9d-9692-50cca381c989
   - b9c5c0c0-2b81-42ac-82d9-79b16863bd4f
@@ -54,3 +53,4 @@ deliveredSyncIds:
   - 48b50aa5-3d91-4179-85ad-b97544c0ed1c
   - ef44b633-7a1e-4969-a4f2-bc6397a0e37a
   - f48d6c8a-90db-4685-8ac1-093c3bdc1668
+  - f523c2d2-14d5-4466-91fc-053c1c7657d8
